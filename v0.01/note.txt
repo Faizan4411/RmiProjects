@@ -1,0 +1,9 @@
+Server (Main Server):
+
+The server defines its remote methods and then registers the object with the RMI Registry, making it available to clients.
+RMI Registry (Second Computer):
+
+RMI Registry is a central service that tracks the names of remote objects and their corresponding references. Without it, clients would have difficulty finding server objects.
+Client(Teesre Computer):
+
+The client references the server object from the RMI Registry and invokes its methods, just as it does with local objects.

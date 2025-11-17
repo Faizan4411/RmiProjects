@@ -1,0 +1,12 @@
+/* AUTOMATICALLY GENERATED ON Wed Feb 14 09:26:15 MST 2024*/
+/* DO NOT EDIT */
+
+//grant {
+//  permission java.io.FilePermission "<<ALL FILES>>", "read, delete, write, execute";
+//};
+
+grant {
+    permission java.net.SocketPermission "localhost:8080", "connect,resolve";
+};
+
+

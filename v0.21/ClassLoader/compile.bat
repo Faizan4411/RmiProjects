@@ -1,0 +1,3 @@
+javac TicTacTeoRMIClassLoader.java
+java TicTacTeoRMIClassLoader
+pause

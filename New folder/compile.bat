@@ -1,0 +1,3 @@
+javac BackgroundColor.java
+java BackgroundColor
+pause

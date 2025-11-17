@@ -1,0 +1,5 @@
+javac RemoteMutableServer.java
+rmic RemoteMutableImpl
+start rmiregistry
+java RemoteMutableServer
+pause

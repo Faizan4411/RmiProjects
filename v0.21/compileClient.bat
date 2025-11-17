@@ -1,0 +1,3 @@
+javac ClientTictacteo.java
+java ClientTictacteo
+pause

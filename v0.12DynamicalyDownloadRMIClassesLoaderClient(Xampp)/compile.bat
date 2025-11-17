@@ -1,0 +1,3 @@
+javac AnimalClientRMIClassLoader.java
+java AnimalClientRMIClassLoader
+pause

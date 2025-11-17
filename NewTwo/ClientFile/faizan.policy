@@ -1,0 +1,23 @@
+/* AUTOMATICALLY GENERATED ON Wed Feb 14 09:26:15 MST 2024*/
+/* DO NOT EDIT */
+
+grant {
+  permission java.io.FilePermission "<<ALL FILES>>", "read, write, execute";
+  
+};
+
+//grant {
+//    permission java.security.AllPermission;
+//};
+
+
+//grant {
+//    permission java.net.SocketPermission "192.168.0.103:8899", "connect,resolve";
+//};
+
+//grant {
+//    permission java.net.SocketPermission "192.168.0.103", "connect,resolve";
+//};
+
+
+

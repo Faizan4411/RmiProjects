@@ -1,0 +1,5 @@
+RemoteMutableImpl_Stub.class
+RemoteMutable.class
+javac RemoteMutableClient.java
+java  RemoteMutableClient
+pause
